@@ -217,6 +217,7 @@ Each website is included only once. Some websites can fall into multiple categor
 - [10015.io](https://10015.io/) - Free all-in-one toolbox for various tasks.
 - [UnTools](https://untools.co/) - Collection of thinking tools and frameworks.
 - [TimeTravel Memento](https://timetravel.mementoweb.org/) - Find Mementos in Internet Archive, Archive-It, British Library, archive.today, GitHub, and more.
+- [ToolNest Zone](https://toolnestzone.com) - Free browser-based calculators and everyday tools; no sign-up required.
 - [discu.eu](https://discu.eu/) - Keep up with the topics you care about through weekly newsletter, social & bots, browser extensions, bookmarklet.
 - [PromoWizard](https://promowizard.softr.app/) - Get promo codes without consuming hours of content on YouTube.
 - [Everybodywiki](https://en.everybodywiki.com/Everybodywiki:Welcome) - Rescues deleted articles and rejected drafts from Wikipedia in multiple languages and welcomes new articles.
